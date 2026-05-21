@@ -1,0 +1,6 @@
+{
+  "name": "جهاز إريكت برو",
+  "description": "صفحة الهبوط والتسوق الاحترافية لجهاز إريكت برو لتعزيز الكفاءة والأداء مع الدعم الفني والضمان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
